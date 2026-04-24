@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiper Module Style Example</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h3>01. 기본 슬라이더</h3>
+  <div class="swiper-module" data-arrow="true" data-perview="3" data-space-between="20">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://picsum.photos/id/10/800/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/11/800/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/12/800/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/13/800/600" alt="img"></div>
+      </div>
+    </div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <h3>02. 풀스크린 (배너)</h3>
+  <div class="swiper-module" data-full="true"  data-autoplay="true">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://picsum.photos/id/20/1200/400" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/21/1200/400" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/22/1200/400" alt="img"></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>03. 페이드 효과</h3>
+  <div class="swiper-module" data-effect="fade" data-autoplay="true" data-infinite="true" data-speed="1000">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://picsum.photos/id/30/800/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/31/800/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/32/800/600" alt="img"></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>04. 반응형 슬라이더</h3>
+  <div class="swiper-module" data-perview-mo="1.2" data-perview-tab="2.5" data-perview-pc="4" data-space-between-mo="10"
+    data-space-between-pc="30" data-arrow="true">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://picsum.photos/id/40/600/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/41/600/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/42/600/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/43/600/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/44/600/600" alt="img"></div>
+      </div>
+    </div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <h3>05. 카드 효과 (크기 조정 필요)</h3>
+  <div class="swiper-module" data-effect="cards" data-lazy="true" data-equal-height="true" data-infinite="true">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="https://picsum.photos/id/50/400/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/51/400/600" alt="img"></div>
+        <div class="swiper-slide"><img src="https://picsum.photos/id/52/400/600" alt="img"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./slide-swiper.js"></script>
+</body>
+
+</html>

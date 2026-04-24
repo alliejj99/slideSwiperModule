@@ -1,0 +1,26 @@
+/* 기본 페이지 스타일 */
+body { padding: 40px; font-family: sans-serif; background: #f9f9f9; } 
+.swiper-module { margin-bottom: 60px; position: relative; } 
+
+h3 { margin-bottom: 15px; color: #333; } 
+
+/* Swiper 기본 높이 */
+.swiper { width: 100%; height: 300px; border-radius: 12px; overflow: hidden; } 
+
+/* 슬라이드 내부 이미지 스타일 (비율 유지) */
+.swiper-slide { background: #eee; display: flex; justify-content: center; align-items: center; font-size: 24px; font-weight: bold; } 
+
+.swiper-slide img { width: 100%; height: 100%; object-fit: cover; /* 이미지가 찌그러지지 않고 꽉 차게 */}
+
+/* 카드 효과를 위한 슬라이드 너비 (중요) */
+/* [data-effect="cards"] .swiper { width: 300px; }  */
+
+/* 내비게이션 버튼 스타일 */
+.swiper-button-next,
+.swiper-button-prev { color: #fff; background: rgba(0, 0, 0, 0.3); padding: 30px 20px; border-radius: 5px; } 
+
+/* style 섹션에 추가하세요 */
+.swiper-wrapper { transition-timing-function: ease-in-out !important; } 
+
+.swiper-button-next::after,
+.swiper-button-prev::after { font-size: 20px; font-weight: bold; } 
